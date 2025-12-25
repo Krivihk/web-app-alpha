@@ -1,0 +1,126 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #ffe0b2);
+    margin: 20px;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #00695c;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    width: 250px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #00695c;
+    outline: none;
+}
+
+select {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    transition: border-color 0.3s;
+}
+
+select:focus {
+    border-color: #00695c;
+    outline: none;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #009688;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #00796b;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#taskList li {
+    background-color: #ffffff;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, border-left 0.3s;
+}
+
+#taskList li.completed {
+    background-color: #c8e6c9;
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+#taskList li.high {
+    border-left: 6px solid #d32f2f; /* красный */
+}
+
+#taskList li.medium {
+    border-left: 6px solid #fbc02d; /* желтый */
+}
+
+#taskList li.low {
+    border-left: 6px solid #388e3c; /* зеленый */
+}
+
+.task-text {
+    flex: 1;
+    margin-left: 10px;
+    font-size: 16px;
+}
+
+.task-buttons button {
+    margin-left: 8px;
+    padding: 6px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #4caf50;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+
+.task-buttons button:hover {
+    background-color: #388e3c;
+}
+
+/* Стиль для важной задачи */
+.important {
+    font-weight: bold;
+    background-color: #fff3e0;
+}

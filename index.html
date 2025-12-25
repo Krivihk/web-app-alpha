@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Домашние дела для ребенка</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <h1>Домашние дела для ребенка</h1>
+    
+    <div class="controls">
+        <input type="text" id="taskInput" placeholder="Введите задачу" />
+        <select id="prioritySelect">
+            <option value="low">Низкий приоритет</option>
+            <option value="medium">Средний приоритет</option>
+            <option value="high">Высокий приоритет</option>
+        </select>
+        <button onclick="addTask()">Добавить</button>
+        <button onclick="clearCompleted()">Удалить выполненные</button>
+        <button onclick="showAll()">Все</button>
+        <button onclick="showActive()">Невыполненные</button>
+        <button onclick="showCompleted()">Выполненные</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <h2>Общее количество баллов: <span id="score">0</span></h2>
+    <script src="script.js"></script>
+</body>
+</html>
